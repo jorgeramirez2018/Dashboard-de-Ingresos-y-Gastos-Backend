@@ -1,0 +1,10 @@
+gcloudignore
+.git
+.gitignore
+.codeoss/
+.metadata/
+target/
+bin/
+.settings/
+.project
+.classpath
